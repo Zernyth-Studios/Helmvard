@@ -19,7 +19,7 @@
     <properties>
         <!-- Java 25 = aktuelle LTS-Version -->
         <maven.compiler.release>25</maven.compiler.release>
-        <flyway.version>13.14.0</flyway.version>
+        <flyway.version>13.15.0</flyway.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
